@@ -1,0 +1,51 @@
+body{
+    font-family: Arial;
+    margin: 20px;
+}
+
+h2{
+    text-align: center;
+}
+
+form{
+    width: 300px;
+    margin: auto;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button{
+    width: 100%;
+    padding: 8px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkblue;
+}
+
+table{
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+table, th, td{
+    border: 1px solid black;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: lightgray;
+}
